@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "adbanana": {
+      "type": "http",
+      "url": "https://api.adbanana.co/v1/mcp"
+    }
+  }
+}

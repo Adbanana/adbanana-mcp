@@ -1,0 +1,14 @@
+{
+  "name": "adbanana",
+  "owner": { "name": "AdBanana", "url": "https://adbanana.co" },
+  "metadata": {
+    "description": "AdBanana plugins for Claude Code"
+  },
+  "plugins": [
+    {
+      "name": "adbanana",
+      "source": "./",
+      "description": "On-model fashion photoshoots, pictures, marketplace resizes and product films through AdBanana's MCP server."
+    }
+  ]
+}

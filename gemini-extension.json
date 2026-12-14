@@ -1,0 +1,13 @@
+{
+  "name": "adbanana",
+  "version": "1.0.0",
+  "description": "On-model fashion photoshoots, product pictures, marketplace resizes and product films from your product photos.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "adbanana": {
+      "url": "https://api.adbanana.co/v1/mcp",
+      "type": "http",
+      "description": "AdBanana: photoshoots, pictures, Studio jobs, marketplace sizes and films in your AdBanana workspace"
+    }
+  }
+}

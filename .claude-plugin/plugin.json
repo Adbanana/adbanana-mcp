@@ -1,0 +1,25 @@
+{
+  "name": "adbanana",
+  "displayName": "AdBanana",
+  "version": "1.0.0",
+  "description": "On-model fashion photoshoots, pictures, Studio jobs, marketplace resizes and product films from product photos, through AdBanana's MCP server.",
+  "author": {
+    "name": "AdBanana",
+    "url": "https://adbanana.co"
+  },
+  "homepage": "https://adbanana.co/developers",
+  "repository": "https://github.com/Adbanana/adbanana-mcp",
+  "license": "MIT",
+  "keywords": [
+    "fashion",
+    "photoshoot",
+    "ecommerce",
+    "product-photography",
+    "marketplace",
+    "mcp"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "documentationUrl": "https://adbanana.co/developers",
+  "privacyPolicyUrl": "https://adbanana.co/privacy",
+  "termsOfServiceUrl": "https://adbanana.co/api-terms"
+}
