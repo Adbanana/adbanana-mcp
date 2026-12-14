@@ -1,0 +1,12 @@
+{
+    "actorOutputSchemaVersion": 1,
+    "title": "AdBanana Fashion Photoshoot output",
+    "properties": {
+        "pictures": {
+            "type": "string",
+            "title": "Pictures",
+            "description": "Every finished picture with its download link.",
+            "template": "{{links.apiDefaultDatasetUrl}}/items?view=pictures"
+        }
+    }
+}
