@@ -1,0 +1,7 @@
+{
+    "picture-delivered": {
+        "eventTitle": "Picture delivered",
+        "eventDescription": "A finished picture saved to the dataset with its download link. Your AdBanana credits are charged separately by AdBanana.",
+        "eventPriceUsd": 0.01
+    }
+}

@@ -1,0 +1,25 @@
+{
+    "$schema": "https://apify.com/schemas/v1/dataset.ide.json",
+    "actorSpecification": 1,
+    "fields": {},
+    "views": {
+        "pictures": {
+            "title": "Pictures",
+            "transformation": {
+                "fields": ["pictureUrl", "status", "size", "photoshootId", "pictureId", "productId", "appUrl"]
+            },
+            "display": {
+                "component": "table",
+                "properties": {
+                    "pictureUrl": { "label": "Picture", "format": "image" },
+                    "status": { "label": "Status", "format": "text" },
+                    "size": { "label": "Size", "format": "text" },
+                    "photoshootId": { "label": "Photoshoot", "format": "text" },
+                    "pictureId": { "label": "Picture ID", "format": "text" },
+                    "productId": { "label": "Product", "format": "text" },
+                    "appUrl": { "label": "Open in AdBanana", "format": "link" }
+                }
+            }
+        }
+    }
+}

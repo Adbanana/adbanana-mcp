@@ -1,0 +1,14 @@
+{
+    "$schema": "https://apify.com/schemas/v1/actor.ide.json",
+    "actorSpecification": 1,
+    "name": "adbanana-fashion-photoshoot",
+    "title": "AdBanana Fashion Photoshoot",
+    "description": "On-model fashion photoshoots and product pictures from your product photos or store links, saved to the dataset with download links.",
+    "version": "0.1",
+    "buildTag": "latest",
+    "inputSchema": "./input_schema.json",
+    "storages": {
+        "dataset": "./dataset_schema.json"
+    },
+    "dockerfile": "../Dockerfile"
+}

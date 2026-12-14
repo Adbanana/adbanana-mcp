@@ -1,0 +1,121 @@
+{
+    "$schema": "https://apify.com/schemas/v1/input.ide.json",
+    "title": "AdBanana photoshoot or pictures",
+    "type": "object",
+    "schemaVersion": 1,
+    "properties": {
+        "apiKey": {
+            "title": "AdBanana API key",
+            "type": "string",
+            "description": "Your key from AdBanana, Settings → Developers (https://adbanana.co/settings?tab=developers). Keys starting ab_test_ never spend credits and return sample answers; ab_live_ keys spend your AdBanana credits.",
+            "editor": "textfield",
+            "isSecret": true
+        },
+        "mode": {
+            "title": "What to make",
+            "type": "string",
+            "description": "A photoshoot puts your products on models in a set of catalogue shots. Pictures from words makes pictures from a description and reference photos.",
+            "editor": "select",
+            "enum": ["photoshoot", "generate"],
+            "enumTitles": ["Photoshoot of my products", "Pictures from words"],
+            "default": "photoshoot"
+        },
+        "productUrls": {
+            "title": "Product page links",
+            "type": "array",
+            "description": "Store product pages (Shopify and most stores). Each is added to your AdBanana catalogue for free, then photographed.",
+            "editor": "stringList",
+            "prefill": ["https://store.example/products/kurta"],
+            "sectionCaption": "Photoshoot"
+        },
+        "productIds": {
+            "title": "AdBanana product IDs",
+            "type": "array",
+            "description": "Products already in your AdBanana catalogue (used together with any links above).",
+            "editor": "stringList"
+        },
+        "photoshootName": {
+            "title": "Photoshoot name",
+            "type": "string",
+            "editor": "textfield",
+            "default": "Apify photoshoot"
+        },
+        "kitId": {
+            "title": "Pose kit ID",
+            "type": "string",
+            "description": "A shot list from your AdBanana account. Without one, your workspace default is used.",
+            "editor": "textfield"
+        },
+        "background": {
+            "title": "Background",
+            "type": "string",
+            "editor": "select",
+            "enum": ["white", "offwhite", "cream", "beige", "lightgray", "gray", "black", "navy", "blush", "sage"],
+            "default": "white"
+        },
+        "note": {
+            "title": "Note",
+            "type": "string",
+            "description": "Styling or mood to keep to, up to 1,200 characters.",
+            "editor": "textarea"
+        },
+        "previewOnly": {
+            "title": "Preview only",
+            "type": "boolean",
+            "description": "Make one picture first to check the look.",
+            "default": false
+        },
+        "prompt": {
+            "title": "What to make",
+            "type": "string",
+            "description": "For example: the kurta on a model in a Jaipur courtyard, golden hour.",
+            "editor": "textarea",
+            "sectionCaption": "Pictures from words"
+        },
+        "referenceImageUrls": {
+            "title": "Reference photo links",
+            "type": "array",
+            "description": "Up to 10 https links: product, model or place photos.",
+            "editor": "stringList"
+        },
+        "aspectRatio": {
+            "title": "Frame",
+            "type": "string",
+            "editor": "select",
+            "enum": ["auto", "9:16", "4:5", "1:1", "4:3", "16:9", "21:9"],
+            "default": "4:5"
+        },
+        "outputs": {
+            "title": "Number of pictures",
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 10,
+            "default": 1
+        },
+        "size": {
+            "title": "Size",
+            "type": "string",
+            "description": "1K = 1 AdBanana credit a picture, 2K = 2, 4K = 4 (8K = 8, pictures from words only).",
+            "editor": "select",
+            "enum": ["1K", "2K", "4K", "8K"],
+            "default": "2K",
+            "sectionCaption": "Size and spending"
+        },
+        "maxCredits": {
+            "title": "Max AdBanana credits",
+            "type": "integer",
+            "description": "The run is refused before anything starts if it would cost more AdBanana credits than this.",
+            "minimum": 1,
+            "default": 20
+        },
+        "timeoutMinutes": {
+            "title": "Wait for pictures (minutes)",
+            "type": "integer",
+            "description": "Pictures take a few minutes each. After this the run ends and saves whatever is ready; the rest keep being made in your AdBanana account.",
+            "minimum": 1,
+            "maximum": 120,
+            "default": 30
+        }
+    },
+    "required": ["apiKey", "mode"]
+}

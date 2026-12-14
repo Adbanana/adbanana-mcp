@@ -1,0 +1,18 @@
+{
+    "name": "adbanana-fashion-photoshoot",
+    "version": "0.1.0",
+    "description": "Apify Actor: AdBanana on-model fashion photoshoots and pictures, saved to the dataset.",
+    "type": "module",
+    "private": true,
+    "engines": {
+        "node": ">=22"
+    },
+    "main": "src/main.js",
+    "scripts": {
+        "start": "node src/main.js"
+    },
+    "dependencies": {
+        "apify": "^4.0.0"
+    },
+    "license": "MIT"
+}
