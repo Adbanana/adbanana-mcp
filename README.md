@@ -2,12 +2,12 @@
 
 # AdBanana MCP server
 
-[AdBanana](https://adbanana.co) makes on-model fashion photoshoots, marketing pictures, banners, ads, marketplace-ready sizes for Myntra, Ajio, Amazon and Flipkart, and short product films from your product photos. This MCP server lets any AI assistant do all of that in your AdBanana workspace.
+[AdBanana](https://adbanana.co/?ref=github) makes on-model fashion photoshoots, marketing pictures, banners, ads, marketplace-ready sizes for Myntra, Ajio, Amazon and Flipkart, and short product films from your product photos. This MCP server lets any AI assistant do all of that in your AdBanana workspace.
 
 - **Server URL:** `https://api.adbanana.co/v1/mcp` (Streamable HTTP, remote; nothing to install)
-- **Sign in:** OAuth. The assistant opens AdBanana, you sign in and press **Allow**, and there is no key to copy. Clients that only take a header can send `Authorization: Bearer <AdBanana API key>` instead. Keys are under [Settings → Developers](https://adbanana.co/settings?tab=developers).
+- **Sign in:** OAuth. The assistant opens AdBanana, you sign in and press **Allow**, and there is no key to copy. Clients that only take a header can send `Authorization: Bearer <AdBanana API key>` instead. Keys are under [Settings → Developers](https://adbanana.co/settings?tab=developers&ref=github).
 - **Official MCP Registry:** `co.adbanana/adbanana`
-- **Docs:** https://adbanana.co/developers · Guide for agents: https://adbanana.co/llms.txt · Terms: https://adbanana.co/api-terms
+- **Docs:** https://adbanana.co/developers?ref=github · Guide for agents: https://adbanana.co/llms.txt · Terms: https://adbanana.co/api-terms
 
 ## Connect
 

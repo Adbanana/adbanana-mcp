@@ -2,7 +2,7 @@
 
 AdBanana is a **remote** MCP server. Nothing needs to be cloned, built or run locally.
 
-1. Ask the user for an AdBanana API key. They make one at https://adbanana.co/settings?tab=developers.
+1. Ask the user for an AdBanana API key. They make one at https://adbanana.co/settings?tab=developers&ref=github.
    - Keys starting `ab_test_` never spend credits and are best for trying things out.
    - Keys starting `ab_live_` spend the workspace's credits.
 2. Add this to the MCP settings file (`cline_mcp_settings.json`), with the key in place of `<KEY>`:
