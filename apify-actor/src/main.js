@@ -70,7 +70,9 @@ async function photoshoot() {
     }
     if (!productIds.length) throw new Error('Give at least one product page link or AdBanana product ID.');
 
-    const size = ['1K', '2K', '4K'].includes(input.size) ? input.size : '2K';
+    // Photoshoots come in 2K and 4K; 1K is for pictures from words only.
+    if (input.size === '1K' || input.size === '8K') log.info(`Photoshoots come in 2K or 4K; using 2K instead of ${input.size}.`);
+    const size = ['2K', '4K'].includes(input.size) ? input.size : '2K';
     const { data: shoot } = await api('POST', '/photoshoots', {
         body: {
             name: input.photoshootName || 'Apify photoshoot',

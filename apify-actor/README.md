@@ -9,7 +9,7 @@ Turn product photos and store links into on-model catalogue pictures, or make pr
 
 ## What you need
 
-An AdBanana account and an API key from [Settings → Developers](https://adbanana.co/settings?tab=developers&ref=apify). Pictures use the credits on your AdBanana account: a 1K picture is 1 credit, 2K is 2, 4K is 4. Failed pictures are never charged. A free `ab_test_` key lets you try the Actor without making or spending anything.
+An AdBanana account and an API key from [Settings → Developers](https://adbanana.co/settings?tab=developers&ref=apify). Pictures use the credits on your AdBanana account: a 2K picture is 2 credits, 4K is 4 (pictures from words can also be 1K for 1 credit). Failed pictures are never charged. A free `ab_test_` key lets you try the Actor without making or spending anything.
 
 Your key is stored encrypted by Apify and is never logged.
 

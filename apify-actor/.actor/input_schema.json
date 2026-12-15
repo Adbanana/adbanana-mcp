@@ -126,7 +126,7 @@
         "size": {
             "title": "Size",
             "type": "string",
-            "description": "1K = 1 AdBanana credit a picture, 2K = 2, 4K = 4 (8K = 8, pictures from words only).",
+            "description": "Photoshoots: 2K = 2 AdBanana credits a picture, 4K = 4. Pictures from words: also 1K = 1 and 8K = 8.",
             "editor": "select",
             "enum": [
                 "1K",
