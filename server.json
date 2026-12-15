@@ -1,0 +1,41 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "co.adbanana/adbanana",
+  "description": "AI fashion photoshoots, virtual try-on, AI product photos, AI ad creatives and product videos.",
+  "title": "AdBanana: AI Fashion Photoshoots, Virtual Try-On & AI Ads",
+  "repository": {
+    "url": "https://github.com/Adbanana/adbanana-mcp",
+    "source": "github"
+  },
+  "version": "1.2.0",
+  "websiteUrl": "https://adbanana.co/developers",
+  "icons": [
+    {
+      "src": "https://adbanana.co/adbanana-logo-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    },
+    {
+      "src": "https://adbanana.co/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.adbanana.co/v1/mcp",
+      "headers": [
+        {
+          "description": "Optional: Bearer <AdBanana API key> from Settings → Developers. Without it, the client signs in with OAuth.",
+          "isSecret": true,
+          "name": "Authorization"
+        }
+      ]
+    }
+  ]
+}
