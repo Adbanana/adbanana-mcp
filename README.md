@@ -31,6 +31,12 @@ AdBanana is listed on [Glama](https://glama.ai/mcp/connectors/co.adbanana/adbana
 - browse all the tools and see the server's quality score and health;
 - try the server online in the [MCP Inspector](https://glama.ai/mcp/inspector) before connecting it to your assistant.
 
+## Short tool list
+
+Clients that cap how many tools they load (Cursor, for example) can connect to `https://api.adbanana.co/v1/mcp?tools=core` instead. It lists 23 core tools (photoshoots, pictures, ads, films, resizes, credits), and every other tool can still be called by name.
+
+Server card (SEP-2127): https://api.adbanana.co/v1/mcp/server-card · Every tool with its inputs: https://adbanana.co/llms-full.txt
+
 ## Tools (53)
 
 - **Before spending:** `get_account`, `get_prices`, `get_capabilities`, `get_balance`, `estimate_cost`
