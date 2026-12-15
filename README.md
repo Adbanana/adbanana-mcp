@@ -2,6 +2,8 @@
 
 # AdBanana MCP server
 
+[![AdBanana MCP connector](https://glama.ai/mcp/connectors/co.adbanana/adbanana/badges/score.svg)](https://glama.ai/mcp/connectors/co.adbanana/adbanana)
+
 [AdBanana](https://adbanana.co/?ref=github) makes on-model fashion photoshoots, marketing pictures, banners, ads, marketplace-ready sizes for Myntra, Ajio, Amazon and Flipkart, and short product films from your product photos. This MCP server lets any AI assistant do all of that in your AdBanana workspace.
 
 - **Server URL:** `https://api.adbanana.co/v1/mcp` (Streamable HTTP, remote; nothing to install)
@@ -20,6 +22,13 @@
 | VS Code | `.vscode/mcp.json`: `{"servers": {"adbanana": {"type": "http", "url": "https://api.adbanana.co/v1/mcp"}}}` |
 | Gemini CLI | `gemini extensions install https://github.com/Adbanana/adbanana-mcp` |
 | Cline | See [llms-install.md](llms-install.md) |
+
+## Try it on Glama
+
+AdBanana is listed on [Glama](https://glama.ai/mcp/connectors/co.adbanana/adbanana). There you can:
+
+- browse all the tools and see the server's quality score and health;
+- try the server online in the [MCP Inspector](https://glama.ai/mcp/inspector) before connecting it to your assistant.
 
 ## Tools (53)
 
