@@ -22,6 +22,7 @@
 | VS Code | `.vscode/mcp.json`: `{"servers": {"adbanana": {"type": "http", "url": "https://api.adbanana.co/v1/mcp"}}}` |
 | Gemini CLI | `gemini extensions install https://github.com/Adbanana/adbanana-mcp` |
 | Cline | See [llms-install.md](llms-install.md) |
+| Kiro | [![Add to Kiro](https://kiro.dev/images/add-to-kiro.svg)](https://kiro.dev/launch/mcp/add?name=adbanana&config=%7B%22url%22%3A%22https%3A%2F%2Fapi.adbanana.co%2Fv1%2Fmcp%22%2C%22disabled%22%3Afalse%2C%22autoApprove%22%3A%5B%5D%7D) or `~/.kiro/settings/mcp.json`: `{"mcpServers": {"adbanana": {"url": "https://api.adbanana.co/v1/mcp"}}}` |
 
 ## Try it on Glama
 
@@ -71,6 +72,6 @@ Gemini CLI opens AdBanana's sign-in on first use; `/mcp auth adbanana` signs in 
 
 ## Support
 
-abhishek@adbanana.co · [Privacy](https://adbanana.co/privacy) · [API terms](https://adbanana.co/api-terms)
+Support: abhishek@adbanana.co or [GitHub issues](https://github.com/Adbanana/adbanana-mcp/issues) · [Privacy policy](https://adbanana.co/privacy) · [API terms](https://adbanana.co/api-terms)
 
 This repository holds documentation and client configuration only. The server itself is hosted by AdBanana.
