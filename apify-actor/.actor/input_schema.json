@@ -7,7 +7,7 @@
         "apiKey": {
             "title": "AdBanana API key",
             "type": "string",
-            "description": "Your key from AdBanana, Settings → Developers (https://adbanana.co/settings?tab=developers). Keys starting ab_test_ never spend credits and return sample answers; ab_live_ keys spend your AdBanana credits.",
+            "description": "Your key from AdBanana, Settings → Developers (https://adbanana.co/settings?tab=developers). Keys starting ab_test_ never spend credits and return sample answers; ab_live_ keys spend your AdBanana credits. Without a key the run only saves a setup guide.",
             "editor": "textfield",
             "isSecret": true
         },
@@ -154,7 +154,6 @@
         }
     },
     "required": [
-        "apiKey",
         "mode"
     ]
 }

@@ -15,7 +15,23 @@ await Actor.init();
 const input = (await Actor.getInput()) ?? {};
 const apiKey = String(input.apiKey || '').trim();
 if (!/^ab_(live|test)_/.test(apiKey)) {
-    await Actor.fail('Add your AdBanana API key (Settings → Developers at https://adbanana.co/settings?tab=developers).');
+    // No key: finish cleanly with a setup guide instead of failing, so a first look (and Apify's daily
+    // default-input check) shows what to do next. Nothing is made or charged.
+    const keysUrl = 'https://adbanana.co/settings?tab=developers&ref=apify';
+    log.warning(`No AdBanana API key given. Create one at ${keysUrl} and add it to the input to make pictures.`);
+    await Actor.pushData({
+        status: 'needs_api_key',
+        message: 'Add your AdBanana API key to make on-model photoshoots. Nothing was made or charged on this run.',
+        appUrl: keysUrl,
+        steps: [
+            'Sign up free at https://adbanana.co/?ref=apify',
+            'Open Settings → Developers and create an API key (ab_live_…, or ab_test_… to try without spending)',
+            'Paste it into the "AdBanana API key" input and run again',
+        ],
+        docs: 'https://adbanana.co/developers?ref=apify',
+    });
+    await Actor.setValue('OUTPUT', { status: 'needs_api_key', keysUrl });
+    await Actor.exit('No API key given: saved a setup guide to the dataset. Nothing was made or charged.');
 }
 const testMode = apiKey.startsWith('ab_test_');
 const runId = Actor.getEnv().actorRunId || `local-${Date.now()}`;
